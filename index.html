@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI数智中台 · 企业级智能体</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a1120;--card:#111b30;--line:rgba(255,255,255,.09);--txt:#e6edf7;--sub:#9fb0cc;--brand:#4f8ef7;--brand2:#8b5cf6}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{padding:64px 0 44px;border-bottom:1px solid var(--line);background:radial-gradient(800px 300px at 50% -80px,rgba(79,142,247,.18),transparent)}
+.badge{display:inline-block;font-size:12px;color:#a9c6ff;background:rgba(79,142,247,.14);border:1px solid rgba(79,142,247,.3);padding:4px 12px;border-radius:20px;margin-bottom:18px}
+h1{font-size:40px;letter-spacing:.5px;margin-bottom:14px}
+h1 span{background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:16px;color:var(--sub);max-width:720px}
+.stats{display:flex;gap:32px;flex-wrap:wrap;margin-top:32px}
+.stat b{display:block;font-size:28px;color:#fff}
+.stat span{font-size:12px;color:var(--sub)}
+section{padding:52px 0}
+h2{font-size:24px;margin-bottom:8px}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.2s}
+.card:hover{border-color:rgba(79,142,247,.45);transform:translateY(-2px)}
+.ico{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px}
+.card h3{font-size:16px;margin-bottom:8px}
+.card p{font-size:13px;color:var(--sub)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.tag{font-size:11px;color:#a9c6ff;background:rgba(79,142,247,.1);border:1px solid rgba(79,142,247,.2);padding:2px 8px;border-radius:6px}
+.flow{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:8px}
+.flow pre{font-size:13px;color:#cfe0ff;white-space:pre-wrap;line-height:1.9;font-family:ui-monospace,Consolas,monospace}
+.stack{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13px;color:#cfe0ff}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--sub);font-size:12px;text-align:center}
+a{color:var(--brand);text-decoration:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="badge">外贸业务 AI 中台 · 源码公开</div>
+  <h1><span>AI 数智中台</span> · 企业级智能体</h1>
+  <p class="lead">用一句话驱动真实业务：意图理解与任务拆解、自然语言直接执行业务功能、自然语言转 SQL 查库、生成式看板、企业知识库、联网问答，并可通过飞书 / 企业微信机器人与 MCP 协议对外提供能力。</p>
+  <div class="stats">
+    <div class="stat"><b>5</b><span>专职 Agent</span></div>
+    <div class="stat"><b>22</b><span>固定业务工作流</span></div>
+    <div class="stat"><b>44</b><span>MCP 对外方法</span></div>
+    <div class="stat"><b>59</b><span>业务数据表</span></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section>
+  <h2>核心能力</h2>
+  <p class="sec-sub">按真实业务域分工，所有能力由同一个企业级智能体统一调度</p>
+  <div class="grid">
+    <div class="card"><div class="ico" style="background:rgba(79,142,247,.2)">✦</div>
+      <h3>企业级智能体</h3><p>意图判层、任务拆解、多 Agent 协作、失败自愈；语义槽位驱动，一句话办成业务。</p>
+      <div class="tags"><span class="tag">调度 Agent</span><span class="tag">自愈纠偏</span><span class="tag">人工确认闸门</span></div></div>
+    <div class="card"><div class="ico" style="background:rgba(139,92,246,.2)">📊</div>
+      <h3>数据查询与生成式看板</h3><p>自然语言转 SQL 直查业务库，统一权威口径；按描述生成独立 HTML 看板页与图表。</p>
+      <div class="tags"><span class="tag">受控 NL2SQL</span><span class="tag">HTML 看板</span><span class="tag">权威口径</span></div></div>
+    <div class="card"><div class="ico" style="background:rgba(34,197,94,.2)">✉</div>
+      <h3>邮箱助手机器人</h3><p>连接指定邮箱，读信、回复、整理、分级分类、汇总简报、获取摘要、读取附件；可配置规则优先命中。</p>
+      <div class="tags"><span class="tag">IMAP/SMTP</span><span class="tag">分级分类</span><span class="tag">专属对话</span></div></div>
+    <div class="card"><div class="ico" style="background:rgba(245,158,11,.2)">💬</div>
+      <h3>IM 机器人</h3><p>飞书长连接 / 企业微信机器人，在聊天窗口直接对话并驱动智能体完成日常工作。</p>
+      <div class="tags"><span class="tag">飞书长连接</span><span class="tag">企业微信</span><span class="tag">图片看板</span></div></div>
+    <div class="card"><div class="ico" style="background:rgba(6,182,212,.2)">🔌</div>
+      <h3>MCP 连接器</h3><p>标准 MCP 协议（Streamable HTTP / SSE）对外暴露 44 个方法，也可配置接入外部 MCP 服务。</p>
+      <div class="tags"><span class="tag">tools/list</span><span class="tag">tools/call</span><span class="tag">权限过滤</span></div></div>
+    <div class="card"><div class="ico" style="background:rgba(239,68,68,.2)">📚</div>
+      <h3>企业知识库</h3><p>空间与目录树、资料导入、切片、检索与 AI 问答，为「知识资料 Agent」提供权威资料。</p>
+      <div class="tags"><span class="tag">知识资料 Agent</span><span class="tag">检索问答</span></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>业务工作流</h2>
+  <p class="sec-sub">22 项固定工作流命中后直接调用对应业务接口，自动带入上传文件并回传进度与产物</p>
+  <div class="grid">
+    <div class="card"><h3>文档处理 Agent</h3><p>文档智能翻译、PDF 内容祛除与翻译、文档视频压缩、PDF 转 EXCEL、数据合并拆分。</p></div>
+    <div class="card"><h3>其余固定工作流</h3><p>工厂报价单转客户报价单 / 外销合同 / 内部报价单、盖章、验货报告、唛头条码、市场资料识别、辅料核对、设计稿贴图等。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>系统架构</h2>
+  <p class="sec-sub">对话入口 → 语义判层 → 专职 Agent 执行 → 权威口径取数 → 大白话 / 看板呈现</p>
+  <div class="flow"><pre>对话入口（网页 / 飞书 / 企业微信 / MCP）
+   └─ 分类 Agent：语义解析 → 结构化意图槽位 {intent, metric, dimension, time, top_n}
+        ├─ 调度 Agent        → 拆解、分派、汇总、自愈
+        ├─ 知识资料 Agent    → 企业知识库 / 系统功能说明
+        ├─ 数据看板 Agent    → 受控 NL2SQL / 权威运营口径 / 生成式 HTML 看板
+        ├─ 外部信息 Agent    → 天气 / 新闻 / 汇率等联网实时信息
+        └─ 文档处理 Agent    → 固定工作流直接调 /api/jobs/run
+             └─ 人工确认闸门：高危写操作先出草稿，确认后执行</pre></div>
+</section>
+
+<section>
+  <h2>技术栈</h2>
+  <div class="stack">
+    <span class="chip">Vue 3 + Vite + Element Plus</span>
+    <span class="chip">FastAPI + SQLAlchemy</span>
+    <span class="chip">MySQL 8.0</span>
+    <span class="chip">Python 3.9</span>
+    <span class="chip">JWT 四角色权限</span>
+    <span class="chip">火山方舟大模型</span>
+    <span class="chip">lark-oapi 长连接</span>
+    <span class="chip">ECharts</span>
+    <span class="chip">标准 MCP / JSON-RPC 2.0</span>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">AI 数智中台 · 企业级智能体 &nbsp;|&nbsp; 仓库：<a href="https://gitee.com/jaclk/aishuzhizhongtai">gitee.com/jaclk/aishuzhizhongtai</a></div></footer>
+</body>
+</html>
